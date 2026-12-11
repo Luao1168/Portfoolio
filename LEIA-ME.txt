@@ -1,0 +1,47 @@
+PORTFÓLIO LUAN BORGES — PACOTE PARA GITHUB E HOSPEDAGEM
+========================================================
+
+O QUE TEM AQUI
+  index.html   a página
+  dados.json   o "banco de dados": textos do Sobre mim, contatos, fotos, empresas e vídeos
+  img/         todas as imagens (fotos, miniaturas, logos, figura do Sobre mim e assinatura)
+
+IMPORTANTE
+  A página lê o dados.json. Se você abrir o index.html direto do computador ou do
+  celular, as fotos NÃO aparecem. Ela funciona hospedada (Vercel, por exemplo) ou
+  com um servidor local (extensão "Live Server" do VS Code).
+
+COMO COLOCAR NO AR (GITHUB + VERCEL)
+  1. Crie uma conta em github.com e um repositório novo (botão "New repository").
+  2. Descompacte este zip no computador. No repositório, clique em
+     "Add file" > "Upload files" e arraste index.html, dados.json e a pasta img.
+     Depois clique em "Commit changes". (Pelo celular não dá para enviar pastas.)
+  3. Entre em vercel.com com a conta do GitHub > "Add New" > "Project" > escolha o
+     repositório > em "Framework Preset" deixe "Other", não preencha Build Command
+     nem Output Directory > "Deploy".
+  4. Pronto: cada alteração enviada ao GitHub publica o site de novo sozinha.
+  5. Domínio próprio (opcional): no projeto da Vercel, "Settings" > "Domains".
+
+  Atenção: o plano gratuito da Vercel (Hobby) é só para uso pessoal e não comercial.
+  Se o portfólio divulga serviços pagos, avalie o plano Pro ou outra hospedagem
+  estática, e confira os termos antes.
+
+COMO EDITAR (tudo no dados.json)
+  Textos do Sobre mim ...... bloco "sobre" (titulo, nome, sobrenome, texto, tag, cartões)
+                             No "texto", separe parágrafos com uma linha em branco (\n\n).
+  Fotos das 3 miniaturas ... "polaroids": [31, 30, 44]  (números das fotos)
+  Contatos ................. bloco "contatos"
+  Fotos do carrossel ....... "destaques": [25, 14, 8]  (números das fotos)
+  Assinatura do painel ..... bloco "assinatura" (imagem em img/sobre/ e o "tracado" que a desenha)
+
+  Adicionar uma foto:
+    1. Salve a imagem em img/fotos/nNNN.webp (NNN = número novo, ex.: n075.webp)
+       e, se quiser carregar mais rápido, uma menor em img/mini/nNNN.webp.
+    2. Em "fotos", copie um item existente e troque n, cat, titulo, prop (largura/altura
+       em pixels), src, w e mini/wm.
+  Remover uma foto: apague o item correspondente em "fotos" (e o arquivo, se quiser).
+
+  Adicionar um vídeo do YouTube:
+    Em "videos", escreva: {"titulo": "Nome do vídeo", "id": "ID_DO_YOUTUBE"}
+    O ID é o código depois de "v=" no endereço do vídeo.
+    Enquanto a lista estiver vazia, a página mostra 3 espaços "Seu vídeo aqui".

@@ -1,0 +1,942 @@
+{
+ "_leia-me": "Banco de dados do portfólio. Cada foto tem um número (n) e o arquivo img/.../nNNN.webp usa o mesmo número. \"fotos\" e \"ia\" aparecem na galeria e na seção Arte com IA, na ordem desta lista. \"destaques\" lista os números das fotos do carrossel. \"principal\" é a foto do topo. \"sobre\" guarda os textos, a figura, os números das 3 fotos das miniaturas (\"polaroids\") e os 3 cartões. \"extras\" são fotos usadas em outros lugares. \"assinatura\" guarda a imagem e o traço da assinatura animada do painel lateral. \"videos\" recebe itens no formato {\"titulo\":\"Nome\",\"id\":\"ID_DO_YOUTUBE\"}. \"pos\" é o ponto de foco do recorte.",
+ "contatos": {
+  "email": "Contatoluaorb@gmail.com",
+  "whatsapp": "5571991586492",
+  "instagram": "euluao_"
+ },
+ "principal": {
+  "n": 31,
+  "tipo": "foto",
+  "titulo": "Perfil com câmera",
+  "prop": "675/900",
+  "pos": "50% 40%",
+  "src": "img/fotos/n031.webp",
+  "w": 675
+ },
+ "extras": [
+  {
+   "n": 30,
+   "tipo": "foto",
+   "titulo": "Câmera na cozinha",
+   "prop": "504/900",
+   "pos": "50% 42%",
+   "src": "img/fotos/n030.webp",
+   "w": 504
+  }
+ ],
+ "sobre": {
+  "titulo": "Olá! Sou",
+  "nome": "Luan",
+  "sobrenome": "Borges",
+  "texto": "Sou fotógrafo, videomaker e designer em Salvador, na Bahia. Crio imagens, vídeos e identidades para marcas, creators e empresas, com atenção aos detalhes e à história por trás de cada projeto.\n\nAtuo na fotografia de eventos, empresarial e de marcas, além de gastronomia e mais. No vídeo, trabalho como videomaker e também como editor, com experiência tanto em pós-produção quanto em entrega em tempo real.\n\nJá trabalhei com marcas como 99, L’Oréal, Red Bull, Honda e Banco Safra.",
+  "tag": "FOTÓGRAFO • VIDEOMAKER • DESIGNER",
+  "figura": {
+   "src": "img/sobre/figura.webp",
+   "alt": "Luan Borges"
+  },
+  "polaroids": [
+   31,
+   30,
+   44
+  ],
+  "cards": [
+   {
+    "icone": "camera",
+    "titulo": "Fotografia",
+    "texto": "Retratos, eventos e lugares registrados com atenção à luz e ao momento."
+   },
+   {
+    "icone": "video",
+    "titulo": "Videomaker",
+    "texto": "Captação de vídeos que contam histórias em movimento."
+   },
+   {
+    "icone": "editor",
+    "titulo": "Edição de vídeo",
+    "texto": "Edição de vídeos, da pós-produção à entrega em tempo real."
+   },
+   {
+    "icone": "music",
+    "titulo": "Cultura e Música",
+    "texto": "Explorando clipes, câmeras antigas e música."
+   },
+   {
+    "icone": "design",
+    "titulo": "Design",
+    "texto": "Identidades visuais, logos e letterings que dão cara às marcas."
+   }
+  ]
+ },
+ "assinatura": {
+  "src": "img/sobre/assinatura.png",
+  "alt": "Assinatura de Luan Borges",
+  "prop": "400/627",
+  "w": 400,
+  "h": 627,
+  "tracado": "M25.6 148.8L33.7 165.6L88.3 260.8L229.2 516.0L259.1 564.0L276.3 588.0L280.9 593.6L284.8 596.8L290.4 599.2L293.2 598.9L294.7 596.0L294.0 588.8L288.0 565.6L271.5 517.6L206.9 346.4L195.1 312.0L193.7 303.2L194.0 296.0L187.3 281.0L194.7 296.7L197.0 299.2L202.2 302.4L205.1 305.6L270.8 430.4L275.8 438.2L286.3 446.2L287.6 437.6L286.0 422.4L278.9 388.0L253.2 281.6L250.6 265.6L251.6 258.4L250.3 254.6L253.2 259.8L260.7 264.5L264.9 269.6L287.5 308.0L323.6 372.8L327.3 377.1L334.0 381.3L336.1 384.6L335.8 381.6L337.2 374.4L334.0 352.8L322.1 300.0L305.9 234.4L304.8 216.8L301.5 209.8L306.7 219.0L316.8 226.4L348.0 273.6L361.9 292.8L365.6 295.9L369.6 297.6L372.8 297.6L375.1 295.8L376.0 292.8L375.2 271.2L363.2 159.2L361.6 124.8L364.4 86.4L365.2 83.2L369.6 74.6L365.1 83.2L362.8 85.7L352.0 90.3L340.0 99.6L212.0 207.0L199.2 213.7L190.4 223.8L199.7 212.8L200.6 210.4L200.9 204.0L204.6 196.0L312.8 17.6"
+ },
+ "videos": [],
+ "destaques": [
+  25,
+  14,
+  8
+ ],
+ "fotos": [
+  {
+   "n": 1,
+   "tipo": "foto",
+   "cat": "Preto e branco",
+   "titulo": "Túnel",
+   "prop": "667/1000",
+   "src": "img/fotos/n001.webp",
+   "w": 667,
+   "mini": "img/mini/n001.webp",
+   "wm": 440
+  },
+  {
+   "n": 2,
+   "tipo": "foto",
+   "cat": "Preto e branco",
+   "titulo": "Passarela",
+   "prop": "667/1000",
+   "src": "img/fotos/n002.webp",
+   "w": 667,
+   "mini": "img/mini/n002.webp",
+   "wm": 440
+  },
+  {
+   "n": 3,
+   "tipo": "foto",
+   "cat": "Preto e branco",
+   "titulo": "Estrutura de ferro",
+   "prop": "667/1000",
+   "src": "img/fotos/n003.webp",
+   "w": 667,
+   "mini": "img/mini/n003.webp",
+   "wm": 440
+  },
+  {
+   "n": 4,
+   "tipo": "foto",
+   "cat": "Preto e branco",
+   "titulo": "Calçada",
+   "prop": "667/1000",
+   "src": "img/fotos/n004.webp",
+   "w": 667,
+   "mini": "img/mini/n004.webp",
+   "wm": 440
+  },
+  {
+   "n": 5,
+   "tipo": "foto",
+   "cat": "Preto e branco",
+   "titulo": "Caminhada",
+   "prop": "667/1000",
+   "src": "img/fotos/n005.webp",
+   "w": 667,
+   "mini": "img/mini/n005.webp",
+   "wm": 440
+  },
+  {
+   "n": 6,
+   "tipo": "foto",
+   "cat": "Preto e branco",
+   "titulo": "Sombra da árvore",
+   "prop": "722/1000",
+   "src": "img/fotos/n006.webp",
+   "w": 722,
+   "mini": "img/mini/n006.webp",
+   "wm": 440
+  },
+  {
+   "n": 44,
+   "tipo": "foto",
+   "cat": "Preto e branco",
+   "titulo": "Sorriso ao sol",
+   "prop": "675/900",
+   "src": "img/fotos/n044.webp",
+   "w": 675,
+   "mini": "img/mini/n044.webp",
+   "wm": 440
+  },
+  {
+   "n": 7,
+   "tipo": "foto",
+   "cat": "Pôr do sol",
+   "titulo": "Pôr do sol I",
+   "prop": "750/1000",
+   "src": "img/fotos/n007.webp",
+   "w": 750,
+   "mini": "img/mini/n007.webp",
+   "wm": 440
+  },
+  {
+   "n": 8,
+   "tipo": "foto",
+   "cat": "Pôr do sol",
+   "titulo": "Pôr do sol II",
+   "prop": "750/1000",
+   "pos": "50% 85%",
+   "src": "img/fotos/n008.webp",
+   "w": 750,
+   "mini": "img/mini/n008.webp",
+   "wm": 440
+  },
+  {
+   "n": 9,
+   "tipo": "foto",
+   "cat": "Retratos",
+   "titulo": "Máscara e flash",
+   "prop": "666/1000",
+   "src": "img/fotos/n009.webp",
+   "w": 666,
+   "mini": "img/mini/n009.webp",
+   "wm": 440
+  },
+  {
+   "n": 10,
+   "tipo": "foto",
+   "cat": "Retratos",
+   "titulo": "Luz quente",
+   "prop": "667/1000",
+   "src": "img/fotos/n010.webp",
+   "w": 667,
+   "mini": "img/mini/n010.webp",
+   "wm": 440
+  },
+  {
+   "n": 40,
+   "tipo": "foto",
+   "cat": "Retratos",
+   "titulo": "Terno e luz vermelha",
+   "prop": "506/900",
+   "src": "img/fotos/n040.webp",
+   "w": 506,
+   "mini": "img/mini/n040.webp",
+   "wm": 371
+  },
+  {
+   "n": 53,
+   "tipo": "foto",
+   "cat": "Retratos",
+   "titulo": "Máscara e chapéu",
+   "prop": "431/768",
+   "src": "img/fotos/n053.webp",
+   "w": 431,
+   "mini": "img/mini/n053.webp",
+   "wm": 370
+  },
+  {
+   "n": 54,
+   "tipo": "foto",
+   "cat": "Retratos",
+   "titulo": "Máscara e luz azul",
+   "prop": "431/768",
+   "src": "img/fotos/n054.webp",
+   "w": 431,
+   "mini": "img/mini/n054.webp",
+   "wm": 370
+  },
+  {
+   "n": 57,
+   "tipo": "foto",
+   "cat": "Retratos",
+   "titulo": "Ensaio na praia",
+   "prop": "354/632",
+   "src": "img/fotos/n057.webp",
+   "w": 354,
+   "mini": "img/mini/n057.webp",
+   "wm": 354
+  },
+  {
+   "n": 58,
+   "tipo": "foto",
+   "cat": "Retratos",
+   "titulo": "Grupo na praia",
+   "prop": "512/768",
+   "src": "img/fotos/n058.webp",
+   "w": 512,
+   "mini": "img/mini/n058.webp",
+   "wm": 440
+  },
+  {
+   "n": 49,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Médico na clínica",
+   "prop": "472/768",
+   "src": "img/fotos/n049.webp",
+   "w": 472,
+   "mini": "img/mini/n049.webp",
+   "wm": 406
+  },
+  {
+   "n": 50,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Executivo no saguão",
+   "prop": "511/768",
+   "src": "img/fotos/n050.webp",
+   "w": 511,
+   "mini": "img/mini/n050.webp",
+   "wm": 439
+  },
+  {
+   "n": 51,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Terno azul",
+   "prop": "432/768",
+   "src": "img/fotos/n051.webp",
+   "w": 432,
+   "mini": "img/mini/n051.webp",
+   "wm": 371
+  },
+  {
+   "n": 52,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Sorriso com brasão",
+   "prop": "536/768",
+   "src": "img/fotos/n052.webp",
+   "w": 536,
+   "mini": "img/mini/n052.webp",
+   "wm": 440
+  },
+  {
+   "n": 55,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Retrato no escritório",
+   "prop": "512/768",
+   "src": "img/fotos/n055.webp",
+   "w": 512,
+   "mini": "img/mini/n055.webp",
+   "wm": 440
+  },
+  {
+   "n": 60,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Blazer azul-marinho",
+   "prop": "432/768",
+   "src": "img/fotos/n060.webp",
+   "w": 432,
+   "mini": "img/mini/n060.webp",
+   "wm": 371
+  },
+  {
+   "n": 61,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Sorriso no escritório",
+   "prop": "512/768",
+   "src": "img/fotos/n061.webp",
+   "w": 512,
+   "mini": "img/mini/n061.webp",
+   "wm": 440
+  },
+  {
+   "n": 62,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Mesa de vidro",
+   "prop": "512/768",
+   "src": "img/fotos/n062.webp",
+   "w": 512,
+   "mini": "img/mini/n062.webp",
+   "wm": 440
+  },
+  {
+   "n": 63,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Consultório",
+   "prop": "432/768",
+   "src": "img/fotos/n063.webp",
+   "w": 432,
+   "mini": "img/mini/n063.webp",
+   "wm": 371
+  },
+  {
+   "n": 64,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Terno preto",
+   "prop": "432/768",
+   "src": "img/fotos/n064.webp",
+   "w": 432,
+   "mini": "img/mini/n064.webp",
+   "wm": 371
+  },
+  {
+   "n": 65,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Blusa laranja",
+   "prop": "432/768",
+   "src": "img/fotos/n065.webp",
+   "w": 432,
+   "mini": "img/mini/n065.webp",
+   "wm": 371
+  },
+  {
+   "n": 66,
+   "tipo": "foto",
+   "cat": "Corporativo",
+   "titulo": "Escritório e reflexo",
+   "prop": "432/768",
+   "src": "img/fotos/n066.webp",
+   "w": 432,
+   "mini": "img/mini/n066.webp",
+   "wm": 371
+  },
+  {
+   "n": 12,
+   "tipo": "foto",
+   "cat": "Bastidores",
+   "titulo": "Luz azul",
+   "prop": "750/1000",
+   "src": "img/fotos/n012.webp",
+   "w": 750,
+   "mini": "img/mini/n012.webp",
+   "wm": 440
+  },
+  {
+   "n": 13,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Mão na mão",
+   "prop": "667/1000",
+   "src": "img/fotos/n013.webp",
+   "w": 667,
+   "mini": "img/mini/n013.webp",
+   "wm": 440
+  },
+  {
+   "n": 14,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Guitarrista à beira-mar",
+   "prop": "667/1000",
+   "pos": "50% 100%",
+   "src": "img/fotos/n014.webp",
+   "w": 667,
+   "mini": "img/mini/n014.webp",
+   "wm": 440
+  },
+  {
+   "n": 15,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Garagem",
+   "prop": "800/1000",
+   "src": "img/fotos/n015.webp",
+   "w": 800,
+   "mini": "img/mini/n015.webp",
+   "wm": 440
+  },
+  {
+   "n": 16,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Carrinho na praça",
+   "prop": "667/1000",
+   "src": "img/fotos/n016.webp",
+   "w": 667,
+   "mini": "img/mini/n016.webp",
+   "wm": 440
+  },
+  {
+   "n": 17,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Cortejo de flores",
+   "prop": "667/1000",
+   "src": "img/fotos/n017.webp",
+   "w": 667,
+   "mini": "img/mini/n017.webp",
+   "wm": 440
+  },
+  {
+   "n": 73,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Cortejo de baianas",
+   "prop": "512/768",
+   "src": "img/fotos/n073.webp",
+   "w": 512,
+   "mini": "img/mini/n073.webp",
+   "wm": 440
+  },
+  {
+   "n": 56,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Brinde na festa",
+   "prop": "512/768",
+   "src": "img/fotos/n056.webp",
+   "w": 512,
+   "mini": "img/mini/n056.webp",
+   "wm": 440
+  },
+  {
+   "n": 47,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Batuque",
+   "prop": "511/768",
+   "src": "img/fotos/n047.webp",
+   "w": 511,
+   "mini": "img/mini/n047.webp",
+   "wm": 439
+  },
+  {
+   "n": 48,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Sorriso de chapéu",
+   "prop": "511/768",
+   "src": "img/fotos/n048.webp",
+   "w": 511,
+   "mini": "img/mini/n048.webp",
+   "wm": 439
+  },
+  {
+   "n": 59,
+   "tipo": "foto",
+   "cat": "Gente e rua",
+   "titulo": "Carro do axé",
+   "prop": "431/768",
+   "src": "img/fotos/n059.webp",
+   "w": 431,
+   "mini": "img/mini/n059.webp",
+   "wm": 370
+  },
+  {
+   "n": 18,
+   "tipo": "foto",
+   "cat": "Mar e lugares",
+   "titulo": "Igreja Nossa Senhora do Bom Despacho",
+   "prop": "1000/1000",
+   "src": "img/fotos/n018.webp",
+   "w": 1000,
+   "mini": "img/mini/n018.webp",
+   "wm": 440
+  },
+  {
+   "n": 19,
+   "tipo": "foto",
+   "cat": "Mar e lugares",
+   "titulo": "Vista das pedras",
+   "prop": "667/1000",
+   "src": "img/fotos/n019.webp",
+   "w": 667,
+   "mini": "img/mini/n019.webp",
+   "wm": 440
+  },
+  {
+   "n": 20,
+   "tipo": "foto",
+   "cat": "Mar e lugares",
+   "titulo": "Barco na praia",
+   "prop": "750/1000",
+   "src": "img/fotos/n020.webp",
+   "w": 750,
+   "mini": "img/mini/n020.webp",
+   "wm": 440
+  },
+  {
+   "n": 21,
+   "tipo": "foto",
+   "cat": "Mar e lugares",
+   "titulo": "Barco Babu",
+   "prop": "645/1000",
+   "src": "img/fotos/n021.webp",
+   "w": 645,
+   "mini": "img/mini/n021.webp",
+   "wm": 426
+  },
+  {
+   "n": 22,
+   "tipo": "foto",
+   "cat": "Mar e lugares",
+   "titulo": "Capa amarela",
+   "prop": "724/1000",
+   "src": "img/fotos/n022.webp",
+   "w": 724,
+   "mini": "img/mini/n022.webp",
+   "wm": 440
+  },
+  {
+   "n": 38,
+   "tipo": "foto",
+   "cat": "Mar e lugares",
+   "titulo": "Vendedor na praia",
+   "prop": "636/900",
+   "src": "img/fotos/n038.webp",
+   "w": 636,
+   "mini": "img/mini/n038.webp",
+   "wm": 440
+  },
+  {
+   "n": 46,
+   "tipo": "foto",
+   "cat": "Mar e lugares",
+   "titulo": "Salto no mar",
+   "prop": "614/768",
+   "src": "img/fotos/n046.webp",
+   "w": 614,
+   "mini": "img/mini/n046.webp",
+   "wm": 440
+  },
+  {
+   "n": 32,
+   "tipo": "foto",
+   "cat": "Arte e espaços",
+   "titulo": "Mural da folha",
+   "prop": "675/900",
+   "src": "img/fotos/n032.webp",
+   "w": 675,
+   "mini": "img/mini/n032.webp",
+   "wm": 440
+  },
+  {
+   "n": 37,
+   "tipo": "foto",
+   "cat": "Arte e espaços",
+   "titulo": "Jardim de vasos",
+   "prop": "675/900",
+   "src": "img/fotos/n037.webp",
+   "w": 675,
+   "mini": "img/mini/n037.webp",
+   "wm": 440
+  },
+  {
+   "n": 33,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Brinde laranja",
+   "prop": "506/900",
+   "src": "img/fotos/n033.webp",
+   "w": 506,
+   "mini": "img/mini/n033.webp",
+   "wm": 371
+  },
+  {
+   "n": 34,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Trio com latas",
+   "prop": "506/900",
+   "src": "img/fotos/n034.webp",
+   "w": 506,
+   "mini": "img/mini/n034.webp",
+   "wm": 371
+  },
+  {
+   "n": 35,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Sorriso na pista",
+   "prop": "506/900",
+   "src": "img/fotos/n035.webp",
+   "w": 506,
+   "mini": "img/mini/n035.webp",
+   "wm": 371
+  },
+  {
+   "n": 36,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Lata em foco",
+   "prop": "506/900",
+   "src": "img/fotos/n036.webp",
+   "w": 506,
+   "mini": "img/mini/n036.webp",
+   "wm": 371
+  },
+  {
+   "n": 39,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Selfie no visor",
+   "prop": "900/506",
+   "src": "img/fotos/n039.webp",
+   "w": 900,
+   "mini": "img/mini/n039.webp",
+   "wm": 440
+  },
+  {
+   "n": 41,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Lata em contraplano",
+   "prop": "563/900",
+   "src": "img/fotos/n041.webp",
+   "w": 563,
+   "mini": "img/mini/n041.webp",
+   "wm": 413
+  },
+  {
+   "n": 42,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Beijo na lata",
+   "prop": "576/900",
+   "src": "img/fotos/n042.webp",
+   "w": 576,
+   "mini": "img/mini/n042.webp",
+   "wm": 422
+  },
+  {
+   "n": 43,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Óculos azul",
+   "prop": "506/900",
+   "src": "img/fotos/n043.webp",
+   "w": 506,
+   "mini": "img/mini/n043.webp",
+   "wm": 371
+  },
+  {
+   "n": 45,
+   "tipo": "foto",
+   "cat": "Eventos",
+   "titulo": "Mãos na lata",
+   "prop": "553/900",
+   "src": "img/fotos/n045.webp",
+   "w": 553,
+   "mini": "img/mini/n045.webp",
+   "wm": 406
+  },
+  {
+   "n": 67,
+   "tipo": "foto",
+   "cat": "Shows e cerimônias",
+   "titulo": "Convidado de linho",
+   "prop": "472/768",
+   "src": "img/fotos/n067.webp",
+   "w": 472,
+   "mini": "img/mini/n067.webp",
+   "wm": 406
+  },
+  {
+   "n": 68,
+   "tipo": "foto",
+   "cat": "Shows e cerimônias",
+   "titulo": "Aclamação",
+   "prop": "472/768",
+   "src": "img/fotos/n068.webp",
+   "w": 472,
+   "mini": "img/mini/n068.webp",
+   "wm": 406
+  },
+  {
+   "n": 69,
+   "tipo": "foto",
+   "cat": "Shows e cerimônias",
+   "titulo": "Palco colorido",
+   "prop": "501/768",
+   "src": "img/fotos/n069.webp",
+   "w": 501,
+   "mini": "img/mini/n069.webp",
+   "wm": 431
+  },
+  {
+   "n": 70,
+   "tipo": "foto",
+   "cat": "Shows e cerimônias",
+   "titulo": "Gargalhada",
+   "prop": "512/768",
+   "src": "img/fotos/n070.webp",
+   "w": 512,
+   "mini": "img/mini/n070.webp",
+   "wm": 440
+  },
+  {
+   "n": 71,
+   "tipo": "foto",
+   "cat": "Shows e cerimônias",
+   "titulo": "Plateia",
+   "prop": "512/768",
+   "src": "img/fotos/n071.webp",
+   "w": 512,
+   "mini": "img/mini/n071.webp",
+   "wm": 440
+  },
+  {
+   "n": 72,
+   "tipo": "foto",
+   "cat": "Shows e cerimônias",
+   "titulo": "Cantora no palco",
+   "prop": "512/768",
+   "src": "img/fotos/n072.webp",
+   "w": 512,
+   "mini": "img/mini/n072.webp",
+   "wm": 440
+  }
+ ],
+ "ia": [
+  {
+   "n": 23,
+   "tipo": "ia",
+   "titulo": "Homem com gaiola",
+   "prop": "747/1000",
+   "src": "img/ia/n023.webp",
+   "w": 747,
+   "mini": "img/mini/n023.webp",
+   "wm": 440
+  },
+  {
+   "n": 24,
+   "tipo": "ia",
+   "titulo": "Senhor de terno roxo",
+   "prop": "747/1000",
+   "src": "img/ia/n024.webp",
+   "w": 747,
+   "mini": "img/mini/n024.webp",
+   "wm": 440
+  },
+  {
+   "n": 25,
+   "tipo": "ia",
+   "titulo": "Senhor sorrindo",
+   "prop": "747/1000",
+   "pos": "50% 40%",
+   "src": "img/ia/n025.webp",
+   "w": 747,
+   "mini": "img/mini/n025.webp",
+   "wm": 440
+  },
+  {
+   "n": 26,
+   "tipo": "ia",
+   "titulo": "Homem acendendo cigarro",
+   "prop": "747/1000",
+   "src": "img/ia/n026.webp",
+   "w": 747,
+   "mini": "img/mini/n026.webp",
+   "wm": 440
+  },
+  {
+   "n": 27,
+   "tipo": "ia",
+   "titulo": "Peixeiro",
+   "prop": "747/1000",
+   "src": "img/ia/n027.webp",
+   "w": 747,
+   "mini": "img/mini/n027.webp",
+   "wm": 440
+  },
+  {
+   "n": 28,
+   "tipo": "ia",
+   "titulo": "Motorista de ônibus",
+   "prop": "747/1000",
+   "src": "img/ia/n028.webp",
+   "w": 747,
+   "mini": "img/mini/n028.webp",
+   "wm": 440
+  },
+  {
+   "n": 29,
+   "tipo": "ia",
+   "titulo": "Mulher rezando",
+   "prop": "747/1000",
+   "src": "img/ia/n029.webp",
+   "w": 747,
+   "mini": "img/mini/n029.webp",
+   "wm": 440
+  },
+  {
+   "n": 74,
+   "tipo": "ia",
+   "titulo": "Homem com rosas",
+   "prop": "900/900",
+   "src": "img/ia/n074.webp",
+   "w": 900,
+   "mini": "img/mini/n074.webp",
+   "wm": 440
+  }
+ ],
+ "empresas": [
+  {
+   "nome": "99 Taxi",
+   "src": "img/logos/99-taxi.webp",
+   "link": ""
+  },
+  {
+   "nome": "L’Oréal",
+   "src": "img/logos/loreal.webp",
+   "link": ""
+  },
+  {
+   "nome": "Ipanema",
+   "src": "img/logos/ipanema.webp",
+   "link": ""
+  },
+  {
+   "nome": "Usaflex",
+   "src": "img/logos/usaflex.webp",
+   "link": ""
+  },
+  {
+   "nome": "Sazon",
+   "src": "img/logos/sazon.webp",
+   "link": ""
+  },
+  {
+   "nome": "Petra Origem",
+   "src": "img/logos/petra-origem.webp",
+   "link": ""
+  },
+  {
+   "nome": "daSim!",
+   "src": "img/logos/dasim.webp",
+   "link": ""
+  },
+  {
+   "nome": "Honda",
+   "src": "img/logos/honda.webp",
+   "link": ""
+  },
+  {
+   "nome": "Red Bull",
+   "src": "img/logos/red-bull.webp",
+   "link": ""
+  },
+  {
+   "nome": "Macaco Gordo",
+   "src": "img/logos/macaco-gordo.webp",
+   "link": ""
+  },
+  {
+   "nome": "Metropole",
+   "src": "img/logos/metropole.webp",
+   "link": ""
+  },
+  {
+   "nome": "O Boticário",
+   "src": "img/logos/o-boticario.webp",
+   "link": ""
+  },
+  {
+   "nome": "Afropunk",
+   "src": "img/logos/afropunk.webp",
+   "link": ""
+  },
+  {
+   "nome": "Pantene",
+   "src": "img/logos/pantene.webp",
+   "link": ""
+  },
+  {
+   "nome": "Banco Safra",
+   "src": "img/logos/banco-safra.webp",
+   "link": ""
+  }
+ ]
+}
